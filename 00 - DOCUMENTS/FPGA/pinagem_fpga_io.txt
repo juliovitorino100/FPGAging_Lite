@@ -113,3 +113,5 @@ Folha              Sinal          Bank     Esfera Pino FPGA
 05 - FPGA_IO_SRAM  FLASH_IO1      bank 68  A8     IO_L25P_68
 05 - FPGA_IO_SRAM  FLASH_IO2      bank 68  H8     IO_L26N_68
 05 - FPGA_IO_SRAM  FLASH_IO3      bank 68  H9     IO_L26P_68
+05 - FPGA_IO_SRAM  FPGA_RX        bank 68  C9     IO_L27P_68
+05 - FPGA_IO_SRAM  FPGA_TX        bank 68  B9     IO_L27N_68
