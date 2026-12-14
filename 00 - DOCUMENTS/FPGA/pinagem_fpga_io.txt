@@ -17,7 +17,7 @@ Folha              Sinal          Bank     Esfera Pino FPGA
 04 - FPGA_IO_MCU   MCU_A15        bank 67  M4     IO_L2P_67
 04 - FPGA_IO_MCU   MCU_A16        bank 66  P4     IO_L40N_66
 04 - FPGA_IO_MCU   MCU_A17        bank 66  R4     IO_L33P_FCS1_B_66
-04 - FPGA_IO_MCU   MCU_A18        bank 66  T3     IO_L35N_SMBALERT_66
+04 - FPGA_IO_MCU   MCU_A18        bank 66  U4     IO_L37P_66
 04 - FPGA_IO_MCU   MCU_A19        bank 67  G1     IO_L10P_AD12P_67
 04 - FPGA_IO_MCU   MCU_A20        bank 67  J1     IO_L17P_67
 04 - FPGA_IO_MCU   MCU_CS         bank 67  K3     IO_L11P_67
@@ -40,7 +40,7 @@ Folha              Sinal          Bank     Esfera Pino FPGA
 04 - FPGA_IO_MCU   MCU_D12        bank 66  U3     IO_L37N_D09_OSPID05_66
 04 - FPGA_IO_MCU   MCU_D13        bank 66  P3     IO_L41P_OSPI_RST_B_66
 04 - FPGA_IO_MCU   MCU_D14        bank 66  T4     IO_L33N_CSI_B_66
-04 - FPGA_IO_MCU   MCU_D15        bank 66  V1     IO_L34P_I2C_SDA_66
+04 - FPGA_IO_MCU   MCU_D15        bank 66  V3     IO_L36P_66
 04 - FPGA_IO_MCU   FPGA_JTAG_TDI  bank 0   C10    TDI_0
 04 - FPGA_IO_MCU   FPGA_JTAG_TDO  bank 0   B12    TDO_0
 04 - FPGA_IO_MCU   FPGA_JTAG_TCK  bank 0   G10    TCK_0
@@ -106,11 +106,7 @@ Folha              Sinal          Bank     Esfera Pino FPGA
 05 - FPGA_IO_SRAM  SRAM_D29       bank 46  V23    IO_L30N_46
 05 - FPGA_IO_SRAM  SRAM_D30       bank 46  U23    IO_L30P_46
 05 - FPGA_IO_SRAM  SRAM_D31       bank 46  AC25   IO_L25P_46
-05 - FPGA_IO_SRAM  FLASH_CS       bank 68  F9     IO_L24N_68
-05 - FPGA_IO_SRAM  FLASH_CLK      bank 68  G9     IO_L24P_68
-05 - FPGA_IO_SRAM  FLASH_IO0      bank 68  A7     IO_L25N_68
-05 - FPGA_IO_SRAM  FLASH_IO1      bank 68  A8     IO_L25P_68
-05 - FPGA_IO_SRAM  FLASH_IO2      bank 68  H8     IO_L26N_68
-05 - FPGA_IO_SRAM  FLASH_IO3      bank 68  H9     IO_L26P_68
 05 - FPGA_IO_SRAM  FPGA_RX        bank 68  C9     IO_L27P_68
 05 - FPGA_IO_SRAM  FPGA_TX        bank 68  B9     IO_L27N_68
+05 - FPGA_IO_SRAM  FPGA_CLK100_P  bank 68  A10    IO_L22P_HDGC_68
+05 - FPGA_IO_SRAM  FPGA_CLK100_N  bank 68  A9     IO_L22N_HDGC_68
