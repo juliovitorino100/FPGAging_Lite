@@ -1,10 +1,10 @@
 Folha              Sinal          Bank     Esfera Pino FPGA
 04 - FPGA_IO_MCU   MCU_A0         bank 67  E1     IO_L3P_67
-04 - FPGA_IO_MCU   MCU_A1         bank 67  L4     IO_L2N_67
+04 - FPGA_IO_MCU   MCU_A1         bank 67  F1     IO_L10N_AD12N_67
 04 - FPGA_IO_MCU   MCU_A2         bank 67  C1     IO_L4P_67
 04 - FPGA_IO_MCU   MCU_A3         bank 67  L3     IO_L16N_AD14N_67
 04 - FPGA_IO_MCU   MCU_A4         bank 67  L1     IO_L1P_67
-04 - FPGA_IO_MCU   MCU_A5         bank 67  F1     IO_L10N_AD12N_67
+04 - FPGA_IO_MCU   MCU_A5         bank 67  L4     IO_L2N_67
 04 - FPGA_IO_MCU   MCU_A6         bank 66  AA2    IO_L31N_D05_OSPID01_66
 04 - FPGA_IO_MCU   MCU_A7         bank 66  V2     IO_L26N_66
 04 - FPGA_IO_MCU   MCU_A8         bank 66  Y1     IO_L27P_66
@@ -19,11 +19,11 @@ Folha              Sinal          Bank     Esfera Pino FPGA
 04 - FPGA_IO_MCU   MCU_A17        bank 66  R4     IO_L33P_FCS1_B_66
 04 - FPGA_IO_MCU   MCU_A18        bank 66  U4     IO_L37P_66
 04 - FPGA_IO_MCU   MCU_A19        bank 67  G1     IO_L10P_AD12P_67
-04 - FPGA_IO_MCU   MCU_A20        bank 67  J1     IO_L17P_67
+04 - FPGA_IO_MCU   MCU_A20        bank 67  J3     IO_L11N_67
 04 - FPGA_IO_MCU   MCU_CS         bank 67  K3     IO_L11P_67
 04 - FPGA_IO_MCU   MCU_OE         bank 67  J2     IO_L18P_67
 04 - FPGA_IO_MCU   MCU_WE         bank 67  H3     IO_L20P_AD10P_67
-04 - FPGA_IO_MCU   MCU_UB         bank 67  J3     IO_L11N_67
+04 - FPGA_IO_MCU   MCU_UB         bank 67  J1     IO_L17P_67
 04 - FPGA_IO_MCU   MCU_LB         bank 67  D1     IO_L3N_67
 04 - FPGA_IO_MCU   MCU_D0         bank 67  K1     IO_L1N_67
 04 - FPGA_IO_MCU   MCU_D1         bank 67  M3     IO_L16P_AD14P_67
