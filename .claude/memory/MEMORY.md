@@ -1,0 +1,9 @@
+- [PN parameter on Schlib symbols](schlib-pn-parameter.md) — every symbol saved to Schlib.SchLib needs a PN parameter with the manufacturer part number
+- [Current FPGAging reference path](fpgaging-referencia-caminho.md) — use C:\Users\Public\Documents\Altium\FPGAging; the C:\repositorio_remoto\FPGAging checkout is from Mar/2025
+- [Placement per sheet from the reference](placement-por-sheet-referencia.md) — place one sheet at a time, copying the layout from the FPGAging project (read-only)
+- [Altium placement via script](altium-script-placement.md) — Python path, X2 RunScript, MoveByXY for designators, PcbDoc offsets
+- [SRAM routing](roteamento-sram.md) — 2026-12-04: new stackup (Top/Int3/Int4/Bottom), stage 1 rerouted by the user, pin swap rev 2 to banks 46/47 proposed (0 vias); 2026-12-15 SI review: no matching needed, WE x D11 stacked, CS pull-ups missing
+- [MCU routing](roteamento-mcu.md) — applied 2026-12-05 (0 vias, banks 66/67, MCU_WAIT removed; VCC_MCU now 3.3V since 2026-12-10); check vias vs bottom SMD pads; reserved word `Out` breaks every script; 2026-12-15 SI review: no matching needed, Int1/Int5 planes without net
+- [FPGA clock + pin sweep](proposta-oscilador-pinos.md) — DSC1123DI2-100.0000T (fixed part) LVDS on A10/A9, U206 on Bottom (2026-12-09); A18→U4/D15→V3 applied; open sweep findings
+- [ECO sees script-removed sch objects](altium-eco-stale-compile.md) — RemoveSchObject without robot message → stale compile, duplicate parts/merged nets on Update PCB; reopen sheet first
+- [Flash to MCU / MCU at 3.3V](proposta-flash-mcu.md) — APPLIED 2026-12-10: B602 on OCTOSPI1, VCCO 66/67 on VCCO68_3.3V, C274 moved; saved + ECO clean; DRC, VCC.xlsx, XDC, firmware open
