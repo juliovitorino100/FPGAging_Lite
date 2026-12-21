@@ -1,6 +1,6 @@
 *.SchDocPreview
 /History
 *.PrjPcbStructure
-/01 - SCHEMATICS/*.Harness
 /Project Logs for FPGAging_Lite/*.LOG
 /02 - PCB/*.htm
+*.bak-antes-*
