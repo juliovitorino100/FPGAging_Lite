@@ -29,4 +29,11 @@ metadata:
 - Internal layer IDs in this project: Int1=eMidLayer1(2), Int3=eMidLayer2(3), Int4=eMidLayer3(4), Int6=eMidLayer4(5); planes Int2 GND=39, Int5 PWR=40. Dump coordinates are relative to the board origin (1325,1305) mil.
 - Script project registered in Altium: `C:\Users\Vitorino\AppData\Local\Temp\claude\da9e6c9cbb29b5eb\f2938438-56b6-4267-8200-9ebc726ed416\scratchpad\Placer.PrjScr` (dump.pas/ping.pas/place6.pas). Since 2026-12-02 that dump.pas also writes the net on TRK/ARC and lo/hi layers on VIA, saving dump.txt in `...\Temp\claude\7c322dd7083ccc34\6c78eb17-1ca3-4fe4-b056-194836c4d21b\scratchpad` (change the SaveToFile path in a new session). If place6.pas is open in the Altium editor, ask the user to close the tab before running.
 
+- Second machine (2026-12-21): Altium at `C:\Program Files\Altium\AD25\X2.exe` (26.12.2); `python` on PATH works (3.14, shapely/matplotlib, no olefile, so a small OLE reader has to be written).
+- A script paused in the debugger can be stopped from the command line: `X2.EXE -REditScript:Stop` (verified 2026-12-21). No keys or clicks needed.
+- ERC/netlist from memory: `GetWorkspace.DM_GetProjectFromPath(prj).DM_Compile`, then `DM_DocumentFlattened` (DM_Nets/DM_Pins) and `DM_Violations(i)` (DM_ErrorLevel, DM_DescriptorString, DM_DetailString; `DM_ErrorLevelString` does not exist).
+- In a dump, assign the iterator object to a typed variable (IPCB_Track, IPCB_Via, IPCB_Pad) before reading X1/Size/etc. New nets: `PCBObjectFactory(eNetObject,...)` + `AddPCBObject`. New vias: `Replicate` an existing one, so tenting is kept.
+
 Related: [[placement-por-sheet-referencia]] [[roteamento-sram]]
+
+**Ratsnest after adding copper by script (2026-12-21):** `B.AddPCBObject` does not recompute connectivity, so connection lines stay on nets that are fully routed (31 stale lines on the user's screen; the DRC did not list them as un-routed). After adding or removing tracks/vias, run `B.AnalyzeNet(Net)` on every net touched, then `B.ViewManager_FullUpdate`, and check the leftovers by iterating `eConnectionObject`.

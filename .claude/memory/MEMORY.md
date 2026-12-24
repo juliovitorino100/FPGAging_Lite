@@ -7,3 +7,7 @@
 - [FPGA clock + pin sweep](proposta-oscilador-pinos.md) — DSC1123DI2-100.0000T (fixed part) LVDS on A10/A9, U206 on Bottom (2026-12-09); A18→U4/D15→V3 applied; open sweep findings
 - [ECO sees script-removed sch objects](altium-eco-stale-compile.md) — RemoveSchObject without robot message → stale compile, duplicate parts/merged nets on Update PCB; reopen sheet first
 - [Flash to MCU / MCU at 3.3V](proposta-flash-mcu.md) — APPLIED 2026-12-10: B602 on OCTOSPI1, VCCO 66/67 on VCCO68_3.3V, C274 moved; saved + ECO clean; DRC, VCC.xlsx, XDC, firmware open
+- [I2C split + final signal routing](i2c-separado-roteamento-final.md) — 2026-12-21: internal I2C1 PB8/PB9, CSKB I2C3 PC0/PC1; CURRENT/USART2/READY/LED wired; rev 2: MCU pins chosen by ball position (user feedback), 27 vias; 45 signal nets routed (unsaved at the time); power nets left for later, DRC open
+- [Power planes Int1/Int5](planos-power-int1-int5.md) — 2026-12-22: last power connections via negative planes (92 vias), split layout, script API for split planes; shunt outputs redone as solid polygons with via grids (user feedback: no fan-out tracks on power pads); 5V input redone too; D900 400 mA / R909 1 A limit the 5V supply (open); owner must save, DRC pending
+- [VCCINT at 1.00 V is intentional](vccint-1v-intencional.md) — overvoltage aging, owner accepted the risk on 2026-12-23; do not report or change R109
+- [JLCPCB clearances + CSKB I2C swap](folgas-jlcpcb.md) — 2026-12-23: fab limits, rules applied, VCCBRAM_1V widened, open items from the general review, rule-scope gotchas
