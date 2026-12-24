@@ -11,3 +11,4 @@
 - [Power planes Int1/Int5](planos-power-int1-int5.md) — 2026-12-22: last power connections via negative planes (92 vias), split layout, script API for split planes; shunt outputs redone as solid polygons with via grids (user feedback: no fan-out tracks on power pads); 5V input redone too; D900 400 mA / R909 1 A limit the 5V supply (open); owner must save, DRC pending
 - [VCCINT at 1.00 V is intentional](vccint-1v-intencional.md) — overvoltage aging, owner accepted the risk on 2026-12-23; do not report or change R109
 - [JLCPCB clearances + CSKB I2C swap](folgas-jlcpcb.md) — 2026-12-23: fab limits, rules applied, VCCBRAM_1V widened, open items from the general review, rule-scope gotchas
+- [Int6 plane assigned to GNDADC](int6-gndadc-trocado.md) — 2026-12-24: whole Int6 is GNDADC instead of GND in the PcbDoc and the 00:42 Gerbers; DRC does not flag it; do not send to fab until fixed

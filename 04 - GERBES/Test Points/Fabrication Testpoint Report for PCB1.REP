@@ -1,0 +1,79 @@
+Error Report for  - Users\Vitorino\AppData\Local\Temp\QjzFEBE.tmp
+24/12/2026 00:42:42
+
+Net FT232_VCCA_1.8V with allias 1 too long.
+Net FT232_VCCD_3.3V with allias 2 too long.
+Net FT232_VCORE_1.8V with allias 3 too long.
+Net FT232_VPHY_3.3V with allias 4 too long.
+Net FT232_VPLL_3.3V with allias 5 too long.
+Net FT232_VREGIN_5V with allias 6 too long.
+Warning pad shape change for U205-14 from  to rectangular 57.087mil,23.622mil
+Warning pad shape change for U205-13 from  to rectangular 57.087mil,23.622mil
+Warning pad shape change for U205-12 from  to rectangular 57.087mil,23.622mil
+Warning pad shape change for U205-11 from  to rectangular 57.087mil,23.622mil
+Warning pad shape change for U205-6 from  to rectangular 57.087mil,23.622mil
+Warning pad shape change for U205-5 from  to rectangular 57.087mil,23.622mil
+Warning pad shape change for U205-4 from  to rectangular 57.087mil,23.622mil
+Warning pad shape change for U801-17 from  to rectangular 27.165mil,10.63mil
+Warning pad shape change for U801-18 from  to rectangular 27.165mil,10.63mil
+Warning pad shape change for U801-19 from  to rectangular 27.165mil,10.63mil
+Warning pad shape change for U801-20 from  to rectangular 27.165mil,10.63mil
+Warning pad shape change for U801-21 from  to rectangular 27.165mil,10.63mil
+Warning pad shape change for U801-25 from  to rectangular 27.165mil,10.63mil
+Warning pad shape change for U801-26 from  to rectangular 27.165mil,10.63mil
+Warning pad shape change for U801-27 from  to rectangular 27.165mil,10.63mil
+Warning pad shape change for U801-28 from  to rectangular 27.165mil,10.63mil
+Warning pad shape change for U801-29 from  to rectangular 27.165mil,10.63mil
+Warning pad shape change for U801-30 from  to rectangular 27.165mil,10.63mil
+Warning pad shape change for U801-31 from  to rectangular 27.165mil,10.63mil
+Warning pad shape change for U801-32 from  to rectangular 27.165mil,10.63mil
+Warning pad shape change for U801-33 from  to rectangular 27.165mil,10.63mil
+Warning pad shape change for U206-2 from rounded 33.465mil,9.842mil to rectangular 23.622mil,9.842mil
+Warning pad shape change for U205-2 from  to rectangular 57.087mil,23.622mil
+Pad name A4_B9 too long.
+Pad name B4_A9 too long.
+Warning pad shape change for U205-16 from  to rectangular 57.087mil,23.622mil
+Warning pad shape change for U205-15 from  to rectangular 57.087mil,23.622mil
+Warning pad shape change for U205-8 from  to rectangular 57.087mil,23.622mil
+Warning pad shape change for U205-9 from  to rectangular 57.087mil,23.622mil
+Warning pad shape change for U205-1 from  to rectangular 57.087mil,23.622mil
+Warning pad shape change for U205-7 from  to rectangular 57.087mil,23.622mil
+Warning pad shape change for U801-44 from  to rectangular 27.165mil,10.63mil
+Warning pad shape change for U801-45 from  to rectangular 27.165mil,10.63mil
+Warning pad shape change for U801-43 from  to rectangular 27.165mil,10.63mil
+Warning pad shape change for U206-5 from rounded 33.465mil,9.842mil to rectangular 23.622mil,9.842mil
+Warning pad shape change for U801-37 from  to rectangular 27.165mil,10.63mil
+Warning pad shape change for U801-24 from  to rectangular 27.165mil,10.63mil
+Warning pad shape change for U801-39 from  to rectangular 27.165mil,10.63mil
+Warning pad shape change for U801-46 from  to rectangular 27.165mil,10.63mil
+Warning pad shape change for U801-12 from  to rectangular 27.165mil,10.63mil
+Warning pad shape change for U801-38 from  to rectangular 27.165mil,10.63mil
+Warning pad shape change for U801-3 from  to rectangular 27.165mil,10.63mil
+Warning pad shape change for U801-8 from  to rectangular 27.165mil,10.63mil
+Warning pad shape change for U801-40 from  to rectangular 27.165mil,10.63mil
+Warning pad shape change for U801-13 from  to rectangular 27.165mil,10.63mil
+Warning pad shape change for U801-14 from  to rectangular 27.165mil,10.63mil
+Warning pad shape change for U801-15 from  to rectangular 27.165mil,10.63mil
+Warning pad shape change for U801-16 from  to rectangular 27.165mil,10.63mil
+Warning pad shape change for U205-10 from  to rectangular 57.087mil,23.622mil
+Warning pad shape change for U801-48 from  to rectangular 27.165mil,10.63mil
+Warning pad shape change for U801-47 from  to rectangular 27.165mil,10.63mil
+Warning pad shape change for U801-42 from  to rectangular 27.165mil,10.63mil
+Warning pad shape change for U801-41 from  to rectangular 27.165mil,10.63mil
+Warning pad shape change for U801-36 from  to rectangular 27.165mil,10.63mil
+Warning pad shape change for U801-35 from  to rectangular 27.165mil,10.63mil
+Warning pad shape change for U801-23 from  to rectangular 27.165mil,10.63mil
+Warning pad shape change for U801-22 from  to rectangular 27.165mil,10.63mil
+Warning pad shape change for U801-11 from  to rectangular 27.165mil,10.63mil
+Warning pad shape change for U801-10 from  to rectangular 27.165mil,10.63mil
+Warning pad shape change for U801-9 from  to rectangular 27.165mil,10.63mil
+Warning pad shape change for U801-4 from  to rectangular 27.165mil,10.63mil
+Pad name B1_A12 too long.
+Pad name A1_B12 too long.
+Warning pad shape change for U801-34 from  to rectangular 27.165mil,10.63mil
+Warning pad shape change for U205-3 from  to rectangular 57.087mil,23.622mil
+Warning pad shape change for U801-5 from  to rectangular 27.165mil,10.63mil
+Warning pad shape change for U801-1 from  to rectangular 27.165mil,10.63mil
+Warning pad shape change for U801-2 from  to rectangular 27.165mil,10.63mil
+Warning pad shape change for U801-6 from  to rectangular 27.165mil,10.63mil
+Warning pad shape change for U801-7 from  to rectangular 27.165mil,10.63mil
