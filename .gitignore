@@ -4,3 +4,7 @@
 /Project Logs for FPGAging_Lite/*.LOG
 /02 - PCB/*.htm
 *.bak-antes-*
+# Exportacao OBJ do Altium (acima do limite de 100 MB do GitHub) e modelos 3D de terceiros
+/07 - 3D/PCB1.obj
+/07 - 3D/PCB1.mtl
+/07 - 3D/modelos/
