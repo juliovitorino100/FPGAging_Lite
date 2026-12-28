@@ -12,3 +12,4 @@
 - [VCCINT at 1.00 V is intentional](vccint-1v-intencional.md) — overvoltage aging, owner accepted the risk on 2026-12-23; do not report or change R109
 - [JLCPCB clearances + CSKB I2C swap](folgas-jlcpcb.md) — 2026-12-23: fab limits, rules applied, VCCBRAM_1V widened, open items from the general review, rule-scope gotchas
 - [Int6 plane assigned to GNDADC](int6-gndadc-trocado.md) — 2026-12-24: Int6 had been GNDADC instead of GND; fixed by the owner the same day (GNDADC island now on Int2); DRC does not flag this, check plane nets after editing
+- [Board renders in Blender](renders-blender.md) — 2026-12-28: final image set, OBJ/models kept out of Git, Cycles speed gotchas; use real scans and Keysight CAD, not procedural models
